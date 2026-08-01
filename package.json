@@ -16,12 +16,12 @@
     "prepare": "husky"
   },
   "devDependencies": {
-    "@cloudflare/vitest-pool-workers": "^0.16.5",
-    "@types/node": "^25.8.0",
+    "@cloudflare/vitest-pool-workers": "^0.19.0",
+    "@types/node": "^26.1.2",
     "eslint": "^10.3.0",
     "husky": "^9.1.7",
     "prettier": "^3.8.3",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.2",
     "typescript-eslint": "^8.59.3",
     "vitest": "~4.1.6",
     "wrangler": "^4.91.0"
